@@ -35,7 +35,7 @@ login = driver.find_element(By.XPATH, "//input[@class='user-l']")
 login.send_keys("r.bayramov36")
 
 password = driver.find_element(By.XPATH, "//input[@class='password-l']")
-password.send_keys("WycS9qJ")
+password.send_keys("")
 
 button = driver.find_element(By.XPATH, "//input[@type='submit']")
 button.click()
